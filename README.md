@@ -1,6 +1,6 @@
 # Document Q&A Assistant using RAG
 
-A resume-ready Retrieval-Augmented Generation project that lets users upload documents, index them into a FAISS vector database, and ask questions using online LLM providers with answers grounded in retrieved document context.
+Retrieval-Augmented Generation project that lets users upload documents, index them into a FAISS vector database, and ask questions using online LLM providers with answers grounded in retrieved document context.
 
 ## Features
 
