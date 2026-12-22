@@ -128,12 +128,6 @@ docker build -t document-assistant .
 docker run --env-file .env -p 8000:8000 document-assistant
 ```
 
-## Resume Bullets
-
-- Built a Retrieval-Augmented Generation based Document Q&A Assistant using LangChain, FAISS, FastAPI, and OpenAI APIs for semantic search over user-provided documents.
-- Designed an end-to-end ingestion pipeline with PDF/text loading, recursive chunking, embedding generation, local vector indexing, top-k retrieval, and context-grounded answer generation.
-- Developed production-style FastAPI endpoints for document upload and AI inference, returning source snippets to improve transparency and answer traceability.
-
 ## Future Improvements
 
 - Add RAGAS evaluation for faithfulness, answer relevancy, and context precision.
